@@ -1,1 +1,1 @@
-Welcome to the Messenger wiki!
+Добро пожаловать в вики Messenger
